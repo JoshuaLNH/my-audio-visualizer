@@ -7,7 +7,7 @@ A simple audio visualizer made with HTML, CSS and JavaScript (Web Audio API and 
 - Play your own audio file, my favorite track or my own song
 - Mirrored pastel pink frequency bars
 - Floating GIFs that appear while the music plays
-- Grainy gradient background
+- pixel art bg
 
 ## Project structure
 
@@ -24,14 +24,7 @@ gifs/
   gif4.gif
 ```
 
-## How to run
-
-1. Open the project folder in VS Code.
-2. Install the **Live Server** extension.
-3. Right-click `index.html` and choose **Open with Live Server**.
-4. Pick a song and enjoy!
-
-Opening `index.html` by double-clicking it may block the visualizer for the built-in songs, so use a local server.
+I'd like the javascript part ! 
 
 ## Credits
 
