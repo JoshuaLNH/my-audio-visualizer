@@ -1,7 +1,7 @@
 body {
     background-image:
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.25'/%3E%3C/svg%3E"),
-        linear-gradient(to bottom right, rgba(255, 212, 202, 0.6), rgba(255, 138, 112, 0.6)),
+        url("bg1.png"),
         url("bg.png");
     background-size: 200px 200px, cover, cover;
     background-position: top left, center, center;
@@ -24,7 +24,7 @@ body {
 
 #canvas {
      max-width: 95vw;
-    background-color: #4A2338; 
+    background-image: linear-gradient(to bottom right, rgba(255, 212, 202, 0.6), rgba(255, 138, 112, 0.6));
     border-radius: 20px;
     outline: 2px dashed #FFAC99;
     filter: drop-shadow(0 30px 30px #2929296b);
