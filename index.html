@@ -6,7 +6,11 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    
     <p>Joshua Audio Visualiser :3</p>
+    <img src="gifs/gif3.gif" class="gif hgauche" alt="GIF 3 introuvable">
+    <img src="gifs/gif4.gif" class="gif hdroite" alt="GIF 4 introuvable">
+    
     <div class="obj">
         
         <input type="file" id="file" accept="audio/*">
@@ -17,6 +21,10 @@
         <canvas id="canvas" width="1100" height="500"></canvas>
     </div>
     <p>Angine de Poitrine - Sarniezz (Live on KEXP)</p>
+    <img src="gifs/gif1.gif" class="gif gauche" alt="GIF 1 introuvable">
+    <img src="gifs/gif2.gif" class="gif droite" alt="GIF 2 introuvable">
+    
+
     <script>
 
 
@@ -90,6 +98,17 @@
                     ctx.fillRect(center - (i + 1) * barWidth, y, barWidth - 1, height * 2); // gauche
             }}
               
+
+            // affiche les GIFs pendant la musique
+            const gifs = document.querySelectorAll(".gif");
+
+            audio.addEventListener("play", () => {
+                gifs.forEach(gif => gif.classList.add("visible"));
+            });
+
+            audio.addEventListener("pause", () => { // pause ou fin du morceau
+                gifs.forEach(gif => gif.classList.remove("visible"));
+            });
     </script>
 </body>
 </html>
