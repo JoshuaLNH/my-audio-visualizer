@@ -10,7 +10,8 @@
     <div class="obj">
         
         <input type="file" id="file" accept="audio/*">
-        <button type="button" id="maMusique">♪ Listen to my music !</button>
+        <button type="button" id="mafavMusique">♪ Listen to my fav music !</button>
+        <button type="button" id="maMusique">♪ Listen to my  own song !</button>
         <audio id="audio" controls></audio>
 
         <canvas id="canvas" width="1100" height="500"></canvas>
@@ -34,8 +35,14 @@
             audio.src = URL.createObjectURL(file.files[0]); // turn your audio into usable data for your script 
             };
 
-            document.getElementById("maMusique").onclick = () => {
+            document.getElementById("mafavMusique").onclick = () => {
                 audio.src = "sarniezz.mp3"; 
+                file.value = "";              
+                audio.play();
+            };
+
+            document.getElementById("maMusique").onclick = () => {
+                audio.src = "my_song.wav"; 
                 file.value = "";              
                 audio.play();
             };
